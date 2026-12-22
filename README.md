@@ -17,8 +17,8 @@ Outputs:
 - Áudio (p5.sound / colunas do computador): sintetiza e reproduz em tempo real a frequência da nota musical (onda sinusoidal) correspondente à combinação de dedos detetada.
 
 Links: 
-- https://github.com/antonybrazao29/Projeto-Final---C-digo-Criativo
-- https://antonybrazao29.github.io/Projeto-Final---C-digo-Criativo/
+- https://github.com/antonybrazao29/Site-da-ocarina---C-digo-Criativo
+- https://antonybrazao29.github.io/Site-da-ocarina---C-digo-Criativo/
 
 1. Comunicação I2C sem bibliotecas externas
 Para manter o código leve e com controlo total sobre os registos do chip, foram criadas funções auxiliares:
