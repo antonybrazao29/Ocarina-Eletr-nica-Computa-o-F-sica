@@ -54,4 +54,5 @@ Durante o desenvolvimento do projeto, as principais dificuldades centraram-se na
 Durante o trabalho, foram utilizadas ferramentas de inteligência artificial como apoio técnico e documental, nomeadamente para compreender e estruturar o código de comunicação entre o ESP8266, o sensor capacitivo MPR121 e o navegador.
 
 Ocarina funcional: https://youtube.com/shorts/dwnJbN48ZxE
+
 Imagens circuito: https://drive.google.com/drive/folders/1zOE0FVzcN2XWwK2SeiqYGykYjY0WvbQE?usp=sharing
