@@ -18,7 +18,7 @@ Outputs:
 
 Links: 
 - https://github.com/antonybrazao29/Projeto-Final---C-digo-Criativo
-- 
+- https://antonybrazao29.github.io/Projeto-Final---C-digo-Criativo/
 
 1. Comunicação I2C sem bibliotecas externas
 Para manter o código leve e com controlo total sobre os registos do chip, foram criadas funções auxiliares:
@@ -53,5 +53,5 @@ Comparando a diferença entre `base` e `filtrado` com e sem o dedo nos orifício
 Durante o desenvolvimento do projeto, as principais dificuldades centraram-se na montagem e na cablagem dos 12 fios desde os orifícios da ocarina até ao sensor capacitivo MPR121 e ao microcontrolador ESP8266, exigindo cuidado para garantir ligações fiáveis num espaço reduzido. Na fase de integração com a aplicação, o maior desafio foi garantir que o site respondia com precisão ao toque real dos dedos: nas primeiras iterações ocorriam falsos positivos, com algumas notas a aparecerem como ativas mesmo sem ninguém estar a tocar nos orifícios, problema que foi resolvido através da calibração dos limiares de toque e solta (TOUCH_THRESHOLD e RELEASE_THRESHOLD) com o modo de diagnóstico (DEBUG_RAW). Por fim, na articulação com o (com)FORMA, o projeto cruza diretamente a prototipagem digital e a computação física, transformando uma peça impressa em 3D numa interface funcional capaz de controlar som e gráficos em tempo real no navegador.
 Durante o trabalho, foram utilizadas ferramentas de inteligência artificial como apoio técnico e documental, nomeadamente para compreender e estruturar o código de comunicação entre o ESP8266, o sensor capacitivo MPR121 e o navegador.
 
-Ocarina funcional: 
+Ocarina funcional: https://youtube.com/shorts/dwnJbN48ZxE
 Imagens circuito: https://drive.google.com/drive/folders/1zOE0FVzcN2XWwK2SeiqYGykYjY0WvbQE?usp=sharing
